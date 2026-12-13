@@ -1,0 +1,33 @@
+{
+  "characters": 430,
+  "letters": 205,
+  "tamil_letters": 171,
+  "letter_kinds": {
+    "vowel": 6,
+    "aytham": 0,
+    "consonant": 28,
+    "uyirmei": 137,
+    "grantha": 0
+  },
+  "words": 51,
+  "unique_words": 48,
+  "sentences": 10,
+  "paragraphs": 3,
+  "avg_words_per_sentence": 5.1,
+  "avg_letters_per_word": 3.8,
+  "type_token_ratio": 0.9412,
+  "hapax_words": 45,
+  "longest_words": [
+    "English",
+    "சனிக்கிழமையும்",
+    "நடைபெறுகிறது",
+    "படிக்கிறார்கள்",
+    "பேசுகிறார்கள்"
+  ],
+  "script_words": {
+    "digit": 2,
+    "latin": 4,
+    "tamil": 45
+  },
+  "tamil_word_share_pct": 88.2
+}
